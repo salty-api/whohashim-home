@@ -131,9 +131,9 @@
   "owner": "Philippe S",
   "opponent": "Torre P",
   "wins": 7,
-  "losses": 13,
-  "pf": 1724.78,
-  "pa": 1855.38
+  "losses": 14,
+  "pf": 1846.24,
+  "pa": 1994.3000000000002
  },
  {
   "owner": "Philippe S",
@@ -1042,10 +1042,10 @@
  {
   "owner": "Torre P",
   "opponent": "Philippe S",
-  "wins": 13,
+  "wins": 14,
   "losses": 7,
-  "pf": 1855.38,
-  "pa": 1724.78
+  "pf": 1994.3000000000002,
+  "pa": 1846.24
  },
  {
   "owner": "Torre P",
@@ -1530,10 +1530,10 @@
  {
   "owner": "Rushabh S",
   "opponent": "Dan F",
-  "wins": 7,
+  "wins": 8,
   "losses": 7,
-  "pf": 1283.0,
-  "pa": 1272.66
+  "pf": 1411.2,
+  "pa": 1383.18
  },
  {
   "owner": "Rushabh S",
@@ -1792,6 +1792,14 @@
   "pa": 768.6200000000001
  },
  {
+  "owner": "Kris C",
+  "opponent": "Ryan M",
+  "wins": 0,
+  "losses": 1,
+  "pf": 117.24,
+  "pa": 154.3
+ },
+ {
   "owner": "Paul R",
   "opponent": "Chris F",
   "wins": 7,
@@ -1938,10 +1946,10 @@
  {
   "owner": "Paul R",
   "opponent": "Nick W",
-  "wins": 4,
+  "wins": 5,
   "losses": 6,
-  "pf": 927.9000000000001,
-  "pa": 959.94
+  "pf": 1068.1200000000001,
+  "pa": 1019.6800000000001
  },
  {
   "owner": "Paul R",
@@ -2323,9 +2331,9 @@
   "owner": "Scott M",
   "opponent": "Donald P",
   "wins": 5,
-  "losses": 2,
-  "pf": 629.28,
-  "pa": 602.68
+  "losses": 3,
+  "pf": 723.48,
+  "pa": 703.7199999999999
  },
  {
   "owner": "Scott M",
@@ -2610,10 +2618,10 @@
  {
   "owner": "Jeff J",
   "opponent": "Dave E",
-  "wins": 9,
+  "wins": 10,
   "losses": 3,
-  "pf": 1014.8399999999999,
-  "pa": 769.3199999999999
+  "pf": 1153.1999999999998,
+  "pa": 830.2199999999999
  },
  {
   "owner": "Jeff J",
@@ -2707,9 +2715,9 @@
   "owner": "Dan F",
   "opponent": "Rushabh S",
   "wins": 7,
-  "losses": 7,
-  "pf": 1272.66,
-  "pa": 1283.0
+  "losses": 8,
+  "pf": 1383.18,
+  "pa": 1411.2
  },
  {
   "owner": "Dan F",
@@ -2994,10 +3002,10 @@
  {
   "owner": "Stephen R",
   "opponent": "Anthony K",
-  "wins": 6,
+  "wins": 7,
   "losses": 2,
-  "pf": 827.3199999999999,
-  "pa": 775.8199999999999
+  "pf": 903.9599999999999,
+  "pa": 822.92
  },
  {
   "owner": "Stephen R",
@@ -3211,9 +3219,9 @@
   "owner": "Dave E",
   "opponent": "Jeff J",
   "wins": 3,
-  "losses": 9,
-  "pf": 769.3199999999999,
-  "pa": 1014.8399999999999
+  "losses": 10,
+  "pf": 830.2199999999999,
+  "pa": 1153.1999999999998
  },
  {
   "owner": "Dave E",
@@ -3323,9 +3331,9 @@
   "owner": "Nick W",
   "opponent": "Paul R",
   "wins": 6,
-  "losses": 4,
-  "pf": 959.94,
-  "pa": 927.9000000000001
+  "losses": 5,
+  "pf": 1019.6800000000001,
+  "pa": 1068.1200000000001
  },
  {
   "owner": "Nick W",
@@ -3459,9 +3467,9 @@
   "owner": "Anthony K",
   "opponent": "Stephen R",
   "wins": 2,
-  "losses": 6,
-  "pf": 775.8199999999999,
-  "pa": 827.3199999999999
+  "losses": 7,
+  "pf": 822.92,
+  "pa": 903.9599999999999
  },
  {
   "owner": "Anthony K",
@@ -3554,10 +3562,10 @@
  {
   "owner": "Donald P",
   "opponent": "Scott M",
-  "wins": 2,
+  "wins": 3,
   "losses": 5,
-  "pf": 602.68,
-  "pa": 629.28
+  "pf": 703.7199999999999,
+  "pa": 723.48
  },
  {
   "owner": "Donald P",
@@ -3710,5 +3718,13 @@
   "losses": 0,
   "pf": 114.24,
   "pa": 90.6
+ },
+ {
+  "owner": "Ryan M",
+  "opponent": "Kris C",
+  "wins": 1,
+  "losses": 0,
+  "pf": 154.3,
+  "pa": 117.24
  }
 ]
