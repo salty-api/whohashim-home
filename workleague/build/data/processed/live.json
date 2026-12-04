@@ -1,12 +1,12 @@
 {
  "year": 2026,
  "week": 13,
- "updated": "2026-12-03 16:16",
+ "updated": "2026-12-04 21:48",
  "games": [
   {
    "a": "Torre P",
    "b": "Dave E",
-   "a_pts": 0,
+   "a_pts": 4.3,
    "b_pts": 0
   },
   {
@@ -19,7 +19,7 @@
    "a": "Jeff J",
    "b": "Anthony K",
    "a_pts": 0,
-   "b_pts": 0
+   "b_pts": 4.8
   },
   {
    "a": "Kris C",
@@ -30,20 +30,20 @@
   {
    "a": "Stephen R",
    "b": "Paul R",
-   "a_pts": 0,
-   "b_pts": 0
+   "a_pts": 17.5,
+   "b_pts": 15.2
   },
   {
    "a": "Scott M",
    "b": "Philippe S",
    "a_pts": 0,
-   "b_pts": 0
+   "b_pts": 25.2
   },
   {
    "a": "Nick W",
    "b": "Dan F",
    "a_pts": 0,
-   "b_pts": 0
+   "b_pts": 4.9
   }
  ]
 }
