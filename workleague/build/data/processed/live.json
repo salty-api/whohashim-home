@@ -1,49 +1,49 @@
 {
  "year": 2026,
  "week": 13,
- "updated": "2026-12-05 21:42",
+ "updated": "2026-12-06 21:37",
  "games": [
   {
    "a": "Torre P",
    "b": "Dave E",
-   "a_pts": 4.3,
-   "b_pts": 0
+   "a_pts": 86.26,
+   "b_pts": 48.6
   },
   {
    "a": "Rushabh S",
    "b": "Ryan M",
-   "a_pts": 0,
-   "b_pts": 0
+   "a_pts": 55.52,
+   "b_pts": 39.3
   },
   {
    "a": "Jeff J",
    "b": "Anthony K",
-   "a_pts": 0,
-   "b_pts": 4.8
+   "a_pts": 63.9,
+   "b_pts": 49.58
   },
   {
    "a": "Kris C",
    "b": "Donald P",
-   "a_pts": 0,
-   "b_pts": 0
+   "a_pts": 30.5,
+   "b_pts": 52.3
   },
   {
    "a": "Stephen R",
    "b": "Paul R",
-   "a_pts": 17.5,
-   "b_pts": 15.2
+   "a_pts": 74.34,
+   "b_pts": 88.56
   },
   {
    "a": "Scott M",
    "b": "Philippe S",
-   "a_pts": 0,
-   "b_pts": 25.2
+   "a_pts": 80.72,
+   "b_pts": 59.8
   },
   {
    "a": "Nick W",
    "b": "Dan F",
-   "a_pts": 0,
-   "b_pts": 4.9
+   "a_pts": 61.0,
+   "b_pts": 66.12
   }
  ]
 }
