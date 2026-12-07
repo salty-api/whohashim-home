@@ -931,7 +931,10 @@ def chop_flow():
     chron = sorted(txs, key=lambda t: t.get("status_updated") or t.get("created") or 0)
     ts_of = lambda t: t.get("status_updated") or t.get("created") or 0
     rows = []
-    for pid in cm["players"]:
+    # the "chopped" transaction lists the full roster dropped (the matchup snapshot can miss bench players)
+    dropped = [p for t in all_txs if t.get("type") == "chopped" and cid in (t.get("roster_ids") or []) for p in (t.get("drops") or {})]
+    all_pids = list(dict.fromkeys(list(cm["players"]) + dropped))
+    for pid in all_pids:
         mine = [ts_of(t) for t in chron if (t.get("adds") or {}).get(pid) == cid]
         since = max(mine) if mine else 0
         land = None
@@ -1037,6 +1040,7 @@ body{{max-width:1400px}}
 td,th{{white-space:nowrap}} td.l{{max-width:190px;overflow:hidden;text-overflow:ellipsis}} td br{{display:none}} td.l small{{margin-left:4px}}
 .wcard td.l{{max-width:150px}} td.slot{{max-width:none}}
 </style></head><body>
+<div class="updated" style="text-align:center;font-size:12px;opacity:.7;padding:6px 0">Last updated {datetime.datetime.now().strftime("%b %d, %Y %I:%M %p")}</div>
 <div class="tabs"><button class="on" data-t="week">This Week</button><button data-t="league">League</button><button data-t="waiver">Waivers</button><button data-t="chop">Last Chopped</button></div>
 <div class="pane on" id="pane-week">{week_html}</div>
 <div class="pane" id="pane-waiver">{waiver_html}</div>
