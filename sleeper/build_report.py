@@ -672,10 +672,11 @@ for m in weeks.get(cur, []):
             f'<tr><td class="slot">{slot}</td><td class="l">{e(pname(pid))}{flag} <small>{e(pl.get("team") or "FA")} {e(proj_opp.get(pid, ""))}</small></td>'
             f'<td class="n">{proj.get(pid, 0):.1f}</td><td class="n">{lp or 0:.1f}</td><td class="n st{bs}"><b>{bv:.1f}</b> <small>{bs}</small></td></tr>')
     bench = [x for x in (r["players"] or []) if x not in starters and x != "0"]
-    bn = sorted(bench, key=lambda x: -proj.get(x, 0))
-    worst_start = min((proj.get(x, 0) for x in starters if x != "0"), default=0)
+    bb = {x: blend(x, ppl.get(x)) for x in bench}
+    bn = sorted(bench, key=lambda x: -bb[x][0])
+    worst_start = min((blend(x, lp)[0] for x, lp in zip(starters, spts) if x != "0"), default=0)
     bn_html = ", ".join(
-        f'<span class="{"up" if proj.get(x, 0) > worst_start and ppos(x) in POS else "dim"}">{e(pname(x))} {proj.get(x, 0):.1f}</span>'
+        f'<span class="{"up" if bb[x][0] > worst_start and ppos(x) in POS else "dim"}">{e(pname(x))} {bb[x][0]:.1f}{"" if bb[x][1] == "F" else " <small>" + bb[x][1] + "</small>"}</span>'
         for x in bn[:8])
     gap = best_proj - set_proj
     wk_bar.append((est, live_pts, t))
@@ -683,7 +684,7 @@ for m in weeks.get(cur, []):
 <div class="whead"><b>{e(t["name"])}</b><span class="n big">{est:.1f}<small> est</small></span></div>
 <div class="sub">{e(t["owner"])} | pure proj {set_proj:.1f} | live {live_pts:.1f} | best possible lineup {best_proj:.1f} ({gap:+.1f})</div>
 <table><tr><th>Slot</th><th class="l">Player</th><th>Proj</th><th>Live</th><th>Est</th></tr>{"".join(rows)}</table>
-<div class="bn"><small>Bench (green = projects above a starter):</small> {bn_html}</div></div>'''))
+<div class="bn"><small>Bench (green = beats lowest starter; actual if game final, else projection/live; F=final L=live P=proj):</small> {bn_html}</div></div>'''))
 wk_cards.sort(key=lambda x: -x[0])
 def wk_chart():
     d = sorted(wk_bar, key=lambda x: -x[0])
