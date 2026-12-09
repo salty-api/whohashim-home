@@ -180,6 +180,8 @@ faab_med_left = st.median(1000 - t["faab"] for t in teams.values() if not t["eli
 
 # current roster contributions (starter points for us, season to date)
 roster7 = next(r for r in rosters if r["roster_id"] == ME["id"])
+roster7["players"] = roster7.get("players") or []
+roster7["starters"] = roster7.get("starters") or []
 contrib = {}
 for w in range(1, done + 1):
     m = next(x for x in weeks[w] if x["roster_id"] == ME["id"])
@@ -339,7 +341,8 @@ proj_rows_data.sort(key=lambda x: -x[0])
 proj_tbl = "".join(
     f'<tr{" class=me" if t is ME else ""}><td>{i+1}</td><td class="l">{e(t["name"])}</td><td class="n">{pj:.1f}</td><td class="n">{lp:.1f}</td>'
     f'<td class="n">{pj-proj_rows_data[-1][0]:+.1f}</td></tr>' for i, (pj, t, lp) in enumerate(proj_rows_data))
-my_proj_rank = next(i for i, (pj, t, lp) in enumerate(proj_rows_data) if t is ME) + 1
+my_proj_rank = next((i for i, (pj, t, lp) in enumerate(proj_rows_data) if t is ME), None)
+my_proj_rank = my_proj_rank + 1 if my_proj_rank is not None else "out"
 
 # next-week (Week cur+1) projections for the League tab
 nxt_wk = cur + 1
@@ -416,7 +419,7 @@ def roster_bars():
     n = len(my_roster_proj)
     W, RH, L, R, T = 920, 24, 190, 60, 6
     H = T + n * RH + 6
-    mx = max(max(r[0] for r in my_roster_proj), 1) * 1.05
+    mx = max(max((r[0] for r in my_roster_proj), default=0), 1) * 1.05
     o = [f'<svg viewBox="0 0 {W} {H}" class="chart">']
     for i, (pj, nm, pos, inj, stt) in enumerate(my_roster_proj):
         yy = T + i * RH
