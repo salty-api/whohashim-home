@@ -172,7 +172,7 @@ for p in POS:
 
 opt_by = {rid: st.mean(v) for rid in teams if (v := [g for (r, w), g in opt_gap.items() if r == rid])}
 opt_rank = sorted(opt_by, key=lambda r: opt_by[r]).index(ME["id"]) + 1  # 1 = fewest points left on bench
-my_gap = [(w, opt_gap[(ME["id"], w)]) for w in range(1, done + 1)]
+my_gap = [(w, opt_gap[(ME["id"], w)]) for w in range(1, done + 1) if (ME["id"], w) in opt_gap]
 my_rows_rank = sorted(teams.values(), key=lambda t: -t["total"]).index(ME) + 1
 alive_rank = ([t["id"] for t in alive_teams].index(ME["id"]) + 1) if not ME["elim"] else None
 faab_left = 1000 - ME["faab"]
@@ -253,7 +253,7 @@ if hot_b:
     opps.append("Bench players running hot (last 3 wks avg 10+): " + ", ".join(f"{n} ({r3:.1f})" for _, n, _, _, r3, _, _ in hot_b) + ".")
 recent_lines = [week_info[w]["low"] for w in range(max(1, done - 2), done + 1)]
 opps.append(f'Chop line over the last 3 weeks averaged {st.mean(recent_lines):.1f}; our weekly floor so far is {ME["worst"][1]:.1f} (W{ME["worst"][0]}), '
-            f'and our last-3 average is {st.mean(ME["scores"][w] for w in range(max(1, done - 2), done + 1)):.1f}.')
+            f'and our last-3 average is {st.mean(ME["scores"][w] for w in range(max(1, done - 2), done + 1) if w in ME["scores"]):.1f}.')
 
 pos_rows = "".join(
     f'<tr><td>{p}</td><td class="n">{d["mine"]:.1f}</td><td class="n">{d["lg"]:.1f}</td>'
