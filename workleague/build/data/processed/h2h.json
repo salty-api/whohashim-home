@@ -1155,9 +1155,9 @@
   "owner": "Torre P",
   "opponent": "Stephen R",
   "wins": 6,
-  "losses": 8,
-  "pf": 1401.2599999999998,
-  "pa": 1384.6600000000003
+  "losses": 9,
+  "pf": 1516.7599999999998,
+  "pa": 1512.4400000000003
  },
  {
   "owner": "Torre P",
@@ -1507,9 +1507,9 @@
   "owner": "Rushabh S",
   "opponent": "Jeff J",
   "wins": 5,
-  "losses": 8,
-  "pf": 1076.94,
-  "pa": 1186.8999999999999
+  "losses": 9,
+  "pf": 1165.96,
+  "pa": 1291.3999999999999
  },
  {
   "owner": "Rushabh S",
@@ -2506,10 +2506,10 @@
  {
   "owner": "Jeff J",
   "opponent": "Rushabh S",
-  "wins": 8,
+  "wins": 9,
   "losses": 5,
-  "pf": 1186.8999999999999,
-  "pa": 1076.94
+  "pf": 1291.3999999999999,
+  "pa": 1165.96
  },
  {
   "owner": "Jeff J",
@@ -2906,10 +2906,10 @@
  {
   "owner": "Stephen R",
   "opponent": "Torre P",
-  "wins": 8,
+  "wins": 9,
   "losses": 6,
-  "pf": 1384.6600000000003,
-  "pa": 1401.2599999999998
+  "pf": 1512.4400000000003,
+  "pa": 1516.7599999999998
  },
  {
   "owner": "Stephen R",
