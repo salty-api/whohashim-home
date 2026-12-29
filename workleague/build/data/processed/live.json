@@ -1,19 +1,13 @@
 {
  "year": 2026,
- "week": 16,
- "updated": "2026-12-28 23:38",
+ "week": 17,
+ "updated": "2026-12-29 21:03",
  "games": [
   {
    "a": "Nick W",
-   "b": "Jeff J",
-   "a_pts": 104.54,
-   "b_pts": 92.62
-  },
-  {
-   "a": "Philippe S",
-   "b": "Stephen R",
-   "a_pts": 108.62,
-   "b_pts": 98.04
+   "b": "Philippe S",
+   "a_pts": 0,
+   "b_pts": 0
   }
  ]
 }

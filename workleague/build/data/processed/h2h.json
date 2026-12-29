@@ -242,10 +242,10 @@
  {
   "owner": "Philippe S",
   "opponent": "Stephen R",
-  "wins": 6,
+  "wins": 7,
   "losses": 11,
-  "pf": 1662.0,
-  "pa": 1796.0200000000002
+  "pf": 1770.62,
+  "pa": 1894.0600000000002
  },
  {
   "owner": "Philippe S",
@@ -2611,9 +2611,9 @@
   "owner": "Jeff J",
   "opponent": "Nick W",
   "wins": 4,
-  "losses": 5,
-  "pf": 889.6199999999999,
-  "pa": 936.9000000000001
+  "losses": 6,
+  "pf": 989.2399999999999,
+  "pa": 1041.44
  },
  {
   "owner": "Jeff J",
@@ -2955,9 +2955,9 @@
   "owner": "Stephen R",
   "opponent": "Philippe S",
   "wins": 11,
-  "losses": 6,
-  "pf": 1796.0200000000002,
-  "pa": 1662.0
+  "losses": 7,
+  "pf": 1894.0600000000002,
+  "pa": 1770.62
  },
  {
   "owner": "Stephen R",
@@ -3306,10 +3306,10 @@
  {
   "owner": "Nick W",
   "opponent": "Jeff J",
-  "wins": 5,
+  "wins": 6,
   "losses": 4,
-  "pf": 936.9000000000001,
-  "pa": 889.6199999999999
+  "pf": 1041.44,
+  "pa": 989.2399999999999
  },
  {
   "owner": "Nick W",
